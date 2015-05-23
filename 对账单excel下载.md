@@ -448,3 +448,16 @@ ExcelUtil.java
 			}
 		}
 	}
+
+### 调用示例
+
+    List<String> headers = excel的头部;
+			List<String> totalDatas = 数据集合;
+			List<String> totalHeaders = Arrays
+					.asList(bills.remove(bills.size() - 1));
+			HSSFWorkbook wb = new HSSFWorkbook();
+			wb.createSheet(formatBillDate + "对账单");
+			ExcelUtil.list2excel(wb, headers, bills);
+			ExcelUtil.list2excel(wb, totalHeaders, totalDatas);
+			os = new FileOutputStream(file);
+			wb.write(os);
