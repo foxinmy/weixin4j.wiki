@@ -1,6 +1,7 @@
 调用对账单接口时返回的是文本内容,格式看起来比较费劲,可使用此excelutil类,需要依赖poi包.
 
 ExcelUtil.java
+       
         package com.foxinmy.weixin4j.mp.util;
 
 	import java.io.BufferedInputStream;
