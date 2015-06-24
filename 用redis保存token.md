@@ -54,7 +54,7 @@ RedisTokenStorager.java
         }
 
         @Override
-        public Token lookupToken(String cacheKey) throws WeixinException {
+        public Token lookup(String cacheKey) throws WeixinException {
             Jedis jedis = null;
             try {
                 jedis = jedisPool.getResource();
@@ -71,7 +71,7 @@ RedisTokenStorager.java
         }
 
         @Override
-        public void cachingToken(Token token, String cacheKey)
+        public void caching(String cacheKey,Token token)
                 throws WeixinException {
             Jedis jedis = null;
             try {
