@@ -76,8 +76,12 @@ RedisTokenStorager.java
             Jedis jedis = null;
             try {
                 jedis = jedisPool.getResource();
-                jedis.setex(cacheKey, (int) token.getExpiresIn(),
-                        token.getAccessToken());
+                if (token.getExpiresIn() > 0) {
+		jedis.setex(cacheKey, (int) token.getExpiresIn(),
+			token.getAccessToken());
+		} else {
+			jedis.set(cacheKey, token.getAccessToken());
+		}
             } catch (JedisException e) {
                 jedisPool.returnBrokenResource(jedis);
             } finally {
