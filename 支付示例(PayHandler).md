@@ -1,4 +1,4 @@
-[PayDemo.java](https://gist.github.com/foxinmy/79af6023dec2da25f41b)
+[PayHandler.java](https://gist.github.com/foxinmy/79af6023dec2da25f41b)
 ### JSAPI支付
     public JSONObject jsPay() {
       	WeixinPayAccount weixinAccount = JSON.parseObject(
