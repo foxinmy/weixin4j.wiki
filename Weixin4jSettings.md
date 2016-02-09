@@ -1,5 +1,3 @@
-简介
-----
 Weixin4jSettings类包含对微信接口调用所需的信息,在实例化API核心对象时可以自定义传入.
 
 ## weixinAccount/weixinPayAccount属性
