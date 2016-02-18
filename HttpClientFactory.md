@@ -11,3 +11,8 @@ NettyHttpClient -> ApacheHttpClient -> SimpleHttpClient(HttpURLConnection)
 
 ### SimpleHttpClient
 基于jdk提供的`HttpURLConnection`实现的http客户端
+
+### 设置默认的HttpClient
+```java
+HttpClientFactory.setDefaultFactory(HttpClientFactory);
+```
