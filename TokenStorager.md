@@ -1,4 +1,4 @@
-weixin4j的token实现,有如下三种方式:
+weixin4j的token存储有如下三种方式:
 
 # MemoryTokenStorager
 内存方式,不推荐使用
