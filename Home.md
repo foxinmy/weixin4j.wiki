@@ -14,26 +14,34 @@ weixin4j几乎每个接口都有相应的单元测试案例,并已投入生产�
 ## 3. 获取weixin4j
 ### 3.1. maven依赖
 微信公众平台API
-
+```xml
 	<dependency>
 	    <groupId>com.foxinmy</groupId>
 	    <artifactId>weixin4j-mp</artifactId>
-	    <version>最新版本号</version>
+	    <version>VERSION_NUM</version>
 	</dependency>
+```
 微信企业号API
-
+```xml
 	<dependency>
 	    <groupId>com.foxinmy</groupId>
 	    <artifactId>weixin4j-qy</artifactId>
-	    <version>最新版本号</version>
+	    <version>VERSION_NUM</version>
 	</dependency>
+```
 微信回调消息服务器
-
+```xml
 	<dependency>
 	    <groupId>com.foxinmy</groupId>
 	    <artifactId>weixin4j-server</artifactId>
-	    <version>最新版本号</version>
+	    <version>VERSION_NUM</version>
 	</dependency>
+```
+或者通过 Gradle:
+```groovy
+compile 'com.foxinmy:weixin4j-xx:VERSION_NUM'
+```
+其中`VERSION_NUM`为最新已发布的版本号,例如`1.6.7`,请点击[这里](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.foxinmy%22)查看。
 
 ### 3.2. 直接下载jar包
   * [weixin4j-mp-xx-full.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-mp%22)&nbsp;[weixin4j-qy-xx-full.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-qy%22)&nbsp;[weixin4j-server-xx.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-server%22)
