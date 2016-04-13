@@ -1,4 +1,4 @@
-Weixin4jSettings类包含对微信接口调用所需的信息,在实例化API核心对象时可以自定义传入.
+Weixin4jSettings类包含对微信接口调用所需的信息,在实例化API实现对象时可以自定义传入.
 
 ## weixinAccount/weixinPayAccount属性
 包含appid/corpid和secret字段,如不设置则获取classpath根路径下的weixin4j.properties文件中的weixin4j.account属性值.
@@ -13,4 +13,4 @@ Weixin4jSettings类包含对微信接口调用所需的信息,在实例化API核
 weixin4j使用的临时目录,比如使用文件方式保存token的目录,如不设置则获取`java.io.tmpdir`目录.
 
 ## certificateFile属性
-使用微信支付某些接口(退款接口等)时需要的证书文件,如不设置则获取系统根目录下的`ca.p12`文件.
+使用微信支付某些接口(退款接口等)时需要的证书文件,如不设置则获取classpath根目录下的`ca.p12`文件.
