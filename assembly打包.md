@@ -7,10 +7,9 @@
 	<plugin>
 		<groupId>org.apache.maven.plugins</groupId>
 		<artifactId>maven-assembly-plugin</artifactId>
-		<version>2.5.1</version>
 		<configuration>
 			<descriptors>
-				<descriptor>src/main/assembly.xml</descriptor>
+				<descriptor>src/main/script/assembly.xml</descriptor>
 			</descriptors>
 			<finalName>weixin4j-server</finalName>
 		</configuration>
