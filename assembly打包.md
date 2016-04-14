@@ -1,6 +1,6 @@
 [assembly](http://maven.apache.org/plugins/maven-assembly-plugin/assembly.html)是maven的一个打包插件,它可以构建一个包含脚本、配置文件以及所有运行时所依赖的元素的完整发布包.
 
-1.复制[assembly.xml](https://github.com/foxinmy/weixin4j/assembly.xml)和[startup.sh](https://github.com/foxinmy/weixin4j/startup.sh)到自己工程的src/main/script目录(新建)下.
+1.复制scirpt目录下的[assembly.xml](https://github.com/foxinmy/weixin4j/script/assembly.xml)和[startup.sh](https://github.com/foxinmy/weixin4j/script/startup.sh)到自己工程的src/main/script目录(新建)下.
 
 2.在项目pom.xml中的/bulid/plugins节点新增如下配置
 
@@ -41,7 +41,7 @@
     
 8.ant远程部署
 
- > 复制[`deploy.xml`](https://github.com/foxinmy/weixin4j/deploy.xml)到自己工程的根目录下.
+ > 复制[`deploy.xml`](https://github.com/foxinmy/weixin4j/script/deploy.xml)到自己工程的根目录下.
  
  > Ant远程部署`deploy.xml`的正确执行需要[`jsch`](http://www.jcraft.com/jsch/)包的支持,下载jar包将其引入执行Ant命令时的`classpath`中.
  
