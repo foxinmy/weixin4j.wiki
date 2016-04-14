@@ -1,6 +1,6 @@
 [assembly](http://maven.apache.org/plugins/maven-assembly-plugin/assembly.html)是maven的一个打包插件,它可以构建一个包含脚本、配置文件以及所有运行时所依赖的元素的完整发布包.
 
-1.复制[assembly.xml](./src/main/assembly.xml)和[startup.sh](./src/main/startup.sh)到自己工程的src/main目录下.
+1.复制[assembly.xml](https://github.com/foxinmy/weixin4j/assembly.xml)和[startup.sh](https://github.com/foxinmy/weixin4j/startup.sh)到自己工程的src/main目录下.
 
 2.在项目pom.xml中的/bulid/plugins节点新增如下配置
 
