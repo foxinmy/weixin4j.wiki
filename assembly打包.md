@@ -42,9 +42,9 @@
     
 8.ant远程部署
 
- > 复制[`deploy.xml`]((https://github.com/foxinmy/weixin4j/deploy.xml)到自己工程的根目录下.
+ > 复制[`deploy.xml`](https://github.com/foxinmy/weixin4j/deploy.xml)到自己工程的根目录下.
  
- > Ant远程部署[`deploy.xml`](./deploy.xml)的正确执行需要[`jsch`](http://www.jcraft.com/jsch/)包的支持,下载jar包将其引入执行Ant命令时的`classpath`中.
+ > Ant远程部署`deploy.xml`的正确执行需要[`jsch`](http://www.jcraft.com/jsch/)包的支持,下载jar包将其引入执行Ant命令时的`classpath`中.
  
  > 正确填写`zip.name`、`host`、`pwd`、`main.dir`、`sub.dir`五个属性值.
  
