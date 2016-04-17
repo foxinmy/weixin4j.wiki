@@ -71,6 +71,8 @@ weixin4j-server主要用于处理微信的被动消息,即用户主动发送给�
 相关参考
 -------
 
+[本地测试](http://natapp.cn/)
+
 ![消息服务时序图](http://7mj4zs.com1.z0.glb.clouddn.com/weixin4j.png)
 
 [assembly打包(辅助)](https://github.com/foxinmy/weixin4j/wiki/assembly%E6%89%93%E5%8C%85)
