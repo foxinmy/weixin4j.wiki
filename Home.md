@@ -41,12 +41,12 @@ weixin4j几乎每个接口都有相应的单元测试案例,并已投入生产�
 ```groovy
 compile 'com.foxinmy:weixin4j-xx:VERSION_NUM'
 ```
-其中`VERSION_NUM`为最新已发布的版本号,例如`1.6.7`,请点击[这里](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.foxinmy%22)查看。
+其中`VERSION_NUM`为最新已发布的版本号,例如`1.6.8`,请点击[这里](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.foxinmy%22)查看。
 
 ### 3.2. 直接下载jar包
   * [weixin4j-mp-xx-full.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-mp%22)&nbsp;[weixin4j-qy-xx-full.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-qy%22)&nbsp;[weixin4j-server-xx.jar](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.foxinmy%22%20AND%20a%3A%22weixin4j-server%22)
 
-  * weixin4j-mp & weixin4j-qy 所需的依赖包: [fastjson1.2+](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.alibaba%22%20AND%20a%3A%22fastjson%22)&nbsp;[jedis2.6+(可选)](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22redis.clients%22%20AND%20a%3A%22jedis%22)
+  * weixin4j-mp & weixin4j-qy 所需的依赖包: [fastjson1.2+](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.alibaba%22%20AND%20a%3A%22fastjson%22)
   
   * weixin4j-server 所需的依赖包: [netty4.x](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22io.netty%22%20AND%20a%3A%22netty-all%22)
 
