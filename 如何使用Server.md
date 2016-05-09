@@ -1,4 +1,4 @@
-weixin4j-server主要用于处理微信的被动消息,即用户主动发送给公众号的消息、系统通知等消息
+weixin4j-server可单独作为一个服务启动,用于处理微信的被动消息,即用户主动发送给公众号的消息、系统通知等消息
 
 ###编写服务启动类
 明文模式并总是调试输出微信请求信息的服务启动类.
@@ -72,6 +72,16 @@ weixin4j-server主要用于处理微信的被动消息,即用户主动发送给�
 -------
 
 [本地测试](http://natapp.cn/)
+
+扫描下图二维码进行体验
+
+ + 关注时回复「欢迎关注～」[SubscribeMessageHandler](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-example/src/main/java/com/foxinmy/weixin4j/example/server/handler/SubscribeMessageHandler.java)
+ + 输入任意文本时回复「收到了文本消息」[TextMessageHandler](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-example/src/main/java/com/foxinmy/weixin4j/example/server/handler/TextMessageHandler.java)
+ + 输入「hello」文本时回复「world」[HelloMessageHandler](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-example/src/main/java/com/foxinmy/weixin4j/example/server/handler/HelloMessageHandler.java)
+ + 发送语音消息时回复「你讲了一句话」[VoiceMessageHandler](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-example/src/main/java/com/foxinmy/weixin4j/example/server/handler/VoiceMessageHandler.java)
+ + 其它消息则回复调试信息[DebugMessageHandler](https://github.com/foxinmy/weixin4j/blob/89bbc8ecb6c763f3c0c50b50a567f727c67f9752/weixin4j-server/src/main/java/com/foxinmy/weixin4j/handler/DebugMessageHandler.java)
+
+![在线体验](http://7mj4zs.com1.z0.glb.clouddn.com/weixin4j.jpeg)
 
 ![消息服务时序图](http://7mj4zs.com1.z0.glb.clouddn.com/weixin4j.png)
 
