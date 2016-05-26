@@ -58,12 +58,13 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 //验证签名
 		String sign = order.getSign();
 		order.setSign(null);
-		String valid_sign = PayUtil.paysignMd5(order,
-				weixinPayProxy.getPayAccount().getPaySignKey());
+		String valid_sign = weixinPayProxy.getWeixinSignature().sign(order);
 		log.info("微信签名----->sign={},vaild_sign={}", sign, valid_sign);
 		if (!sign.equals(valid_sign)) {
 			return XmlStream.toXML(new XmlResult(Consts.FAIL, "签名错误"));
 		}
+//以上代码如果报错请换成下面的代码
+String valid_sign = new WeixinPaymentSignature(weixinPayProxy.getPayAccount().getPaySignKey()).sign(order);
 		// TODO 处理业务逻辑
 		return XmlStream.toXML(new XmlResult(Consts.SUCCESS, ""));
 	}
