@@ -2,7 +2,6 @@
 
 ## 后台构造支付字符串
 ```java
-WeixinPayProxy weixinPayProxy = new WeixinPayProxy();
 		String openId = "用户的唯一标识,如owGBft_vbBbOaQOmpEUE4xDLeRSU";
 		String body = "支付描述,如订单费用";
 		String outTradeNo = "商户侧唯一订单号,如18789913341";
@@ -51,17 +50,16 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 	 *      href="http://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=9_7">支付结果通知</a>
 	 */
 	public String jsPayNotify(InputStream input) throws IOException {
+//获取订单信息
 		String content = StringUtil.newStringUtf8(IOUtil.toByteArray(input));
 		Order order = ListsuffixResultDeserializer.deserialize(content,
 				Order.class);
 		log.info("jsapi_notify_order_info:", order);
+//验证签名
 		String sign = order.getSign();
 		order.setSign(null);
-		WeixinPayAccount weixinAccount = JSON.parseObject(
-				Weixin4jConfigUtil.getValue("account"), WeixinPayAccount.class);
 		String valid_sign = PayUtil.paysignMd5(order,
-				weixinAccount.getPaySignKey());
-		// 如果订单中存在代金券的情况并不适用
+				weixinPayProxy.getPayAccount().getPaySignKey());
 		log.info("微信签名----->sign={},vaild_sign={}", sign, valid_sign);
 		if (!sign.equals(valid_sign)) {
 			return XmlStream.toXML(new XmlResult(Consts.FAIL, "签名错误"));
