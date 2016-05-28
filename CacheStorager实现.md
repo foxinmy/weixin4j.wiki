@@ -1,12 +1,12 @@
-weixin4j的token存储有如下四种方式:
+weixin4j对缓存对象处理有如下四种方式:
 
 # MemoryTokenStorager
 内存方式,不推荐使用
 
-# FileTokenStorager
+# MemoryCacheStorager
 文件方式,默认的token存储方式
 
-# RedisTokenStorager
+# RedisCacheStorager(RedisClusterCacheStorager)
 redis方式,推荐使用(需自行添加[jedis](https://github.com/xetorthio/jedis))
 ```xml
 <dependency>
@@ -16,7 +16,7 @@ redis方式,推荐使用(需自行添加[jedis](https://github.com/xetorthio/jed
 </dependency>
 ```
 
-# MemcacheTokenStorager
+# MemcacheCacheStorager
 memcache方式,推荐使用(需自行添加[Memcached-Java-Client](https://github.com/gwhalin/Memcached-Java-Client))
 ```xml
 <dependency>
