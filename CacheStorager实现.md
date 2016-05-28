@@ -3,8 +3,8 @@ weixin4j对缓存对象处理有如下四种方式:
 # MemoryTokenStorager
 内存方式,不推荐使用
 
-# MemoryCacheStorager
-文件方式,默认的token存储方式
+# FileCacheStorager
+文件方式,默认的缓存方式
 
 # RedisCacheStorager(RedisClusterCacheStorager)
 redis方式,推荐使用(需自行添加[jedis](https://github.com/xetorthio/jedis))
