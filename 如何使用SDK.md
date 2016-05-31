@@ -29,5 +29,4 @@ weixinSuiteProxy.api(suiteId).getOAuthInfo(authCorpId); // 调用具体API(多�
 ```
 
 ### [Weixin4jSettings说明](https://github.com/foxinmy/weixin4j/wiki/Weixin4jSettings)
-### [Weixin4jSuiteSettings说明](https://github.com/foxinmy/weixin4j/wiki/Weixin4jSuiteSettings)
 
