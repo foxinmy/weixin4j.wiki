@@ -23,7 +23,7 @@ weixinProxy.getUser(openid); // 调用具体API,如获取用户信息
 
 ```java
 WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(); // 创建实例
-WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(Weixin4jSuiteSettings); // 或者自定义传入Weixin4jSuiteSettings对象
+WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSuiteSettings对象
 weixinSuiteProxy.api().getOAuthInfo(authCorpId); // 调用具体API(单个套件),如获取企业号的授权信息
 weixinSuiteProxy.api(suiteId).getOAuthInfo(authCorpId); // 调用具体API(多个套件),如获取企业号的授权信息
 ```
