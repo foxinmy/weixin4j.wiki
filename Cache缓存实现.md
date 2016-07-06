@@ -1,6 +1,6 @@
-weixin4j对缓存对象处理有如下四种方式:
+weixin4j对缓存对象处理有如下4种方式:
 
-# MemoryTokenStorager
+# MemoryCacheStorager
 内存方式,不推荐使用
 
 # FileCacheStorager
