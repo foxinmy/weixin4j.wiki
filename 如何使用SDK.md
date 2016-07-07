@@ -24,8 +24,8 @@ weixinProxy.getUser(openid); // 调用具体API,如获取用户信息
 ```java
 WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(); // 创建实例
 WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
-weixinSuiteProxy.component().getComponentAuthInfo(); // 调用具体API(单个组件),如获取公众号的授权信息
-weixinSuiteProxy.component(componentId).getOAuthInfo(authAppId); // 调用具体API(多个组件),如获取公众号的授权信息
+weixinSuiteProxy.component().getAuthInfo(); // 调用具体API(单个组件),如获取公众号的授权信息
+weixinSuiteProxy.component(componentId).getAuthInfo(authAppId); // 调用具体API(多个组件),如获取公众号的授权信息
 ```
 
 ## WeixinSuiteProxy
@@ -34,8 +34,8 @@ weixinSuiteProxy.component(componentId).getOAuthInfo(authAppId); // 调用具体
 ```java
 WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(); // 创建实例
 WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
-weixinSuiteProxy.suite().getOAuthInfo(authCorpId); // 调用具体API(单个套件),如获取企业号的授权信息
-weixinSuiteProxy.suite(suiteId).getOAuthInfo(authCorpId); // 调用具体API(多个套件),如获取企业号的授权信息
+weixinSuiteProxy.suite().getAuthInfo(authCorpId); // 调用具体API(单个套件),如获取企业号的授权信息
+weixinSuiteProxy.suite(suiteId).getAuthInfo(authCorpId); // 调用具体API(多个套件),如获取企业号的授权信息
 ```
 
 ### [Weixin4jSettings说明](https://github.com/foxinmy/weixin4j/wiki/Weixin4jSettings)
