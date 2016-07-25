@@ -54,7 +54,7 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 	 * @see <a
 	 *      href="http://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=9_7">支付结果通知</a>
 	 */
-	public String jsPayNotify(InputStream input) throws IOException {
+	public String payNotify(InputStream input) throws IOException {
 //获取订单信息
 		String content = StringUtil.newStringUtf8(IOUtil.toByteArray(input));
 		Order order = ListsuffixResultDeserializer.deserialize(content,
@@ -62,7 +62,6 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 		log.info("jsapi_notify_order_info:", order);
 //验证签名
 		String sign = order.getSign();
-		order.setSign(null);
 		String valid_sign = weixinPayProxy.getWeixinSignature().sign(order);
 		log.info("微信签名----->sign={},vaild_sign={}", sign, valid_sign);
 		if (!sign.equals(valid_sign)) {
