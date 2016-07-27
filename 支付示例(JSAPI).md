@@ -42,7 +42,7 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 ## 处理支付回调
 ```java
 /**
-	 * JSAPI支付成功(前端)时的回调通知
+	 * 微信支付成功(前端)时的回调通知
 	 * 
 	 * @param inputStream
 	 *            订单回调
@@ -54,6 +54,8 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 	 * @see <a
 	 *      href="http://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=9_7">支付结果通知</a>
 	 */
+        @RequestMapping("/order/notify")
+        @ResponseBody
 	public String payNotify(InputStream input) throws IOException {
 //获取订单信息
 		String content = StringUtil.newStringUtf8(IOUtil.toByteArray(input));
@@ -68,6 +70,7 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 			return XmlStream.toXML(new XmlResult(Consts.FAIL, "签名错误"));
 		}
 		// TODO 处理业务逻辑
+                // 需要ajax的形式返回给微信，保证返回值能写到ResponseInputStream就行，Spring mvc使用 @ResponseBody注解，Servlet使用HttpServletResponse#getWrite#write
 		return XmlStream.toXML(new XmlResult(Consts.SUCCESS, ""));
 	}
 ```
