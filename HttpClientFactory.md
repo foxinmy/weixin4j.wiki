@@ -22,5 +22,5 @@ HttpClientFactory.setDefaultFactory(HttpClientFactory);
 
 ### 设置默认的HttpParams
 ```java
-HttpClientFactory.resolveHttpParams(HttpParams);
+HttpClientFactory.setDefaultParams(HttpParams);
 ```
