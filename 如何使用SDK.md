@@ -5,7 +5,7 @@
 
 ```java
 WeixinPayProxy weixinPayProxy = new WeixinPayProxy(); // 创建实例
-WeixinPayProxy weixinPayProxy = new WeixinPayProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
+// WeixinPayProxy weixinPayProxy = new WeixinPayProxy(WeixinPayAccount);
 weixinPayProxy.createPayRequest(MchPayPackage); // 调用具体API,如创建支付请求对象
 ```
 
@@ -14,7 +14,8 @@ weixinPayProxy.createPayRequest(MchPayPackage); // 调用具体API,如创建支�
 
 ```java
 WeixinProxy weixinProxy = new WeixinProxy(); // 创建实例
-WeixinProxy weixinProxy = new WeixinProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
+// WeixinProxy weixinProxy = new WeixinProxy(CacheStorager);
+// WeixinProxy weixinProxy = new WeixinProxy(WeixinAccount,CacheStorager);
 weixinProxy.getUser(openid); // 调用具体API,如获取用户信息
 ```
 
@@ -23,7 +24,8 @@ weixinProxy.getUser(openid); // 调用具体API,如获取用户信息
 
 ```java
 WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(); // 创建实例
-WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
+// WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(CacheStorager);
+// WeixinComponentProxy weixinComponentProxy = new WeixinComponentProxy(WeixinMpAccount,CacheStorager);
 weixinSuiteProxy.component().getAuthInfo(); // 调用具体API(单个组件),如获取公众号的授权信息
 weixinSuiteProxy.component(componentId).getAuthInfo(authAppId); // 调用具体API(多个组件),如获取公众号的授权信息
 ```
@@ -33,10 +35,16 @@ weixinSuiteProxy.component(componentId).getAuthInfo(authAppId); // 调用具体A
 
 ```java
 WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(); // 创建实例
-WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(Weixin4jSettings); // 或者自定义传入Weixin4jSettings对象
+// WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(CacheStorager);
+// WeixinSuiteProxy weixinSuiteProxy = new WeixinSuiteProxy(WeixinQyAccount,CacheStorager);
 weixinSuiteProxy.suite().getAuthInfo(authCorpId); // 调用具体API(单个套件),如获取企业号的授权信息
 weixinSuiteProxy.suite(suiteId).getAuthInfo(authCorpId); // 调用具体API(多个套件),如获取企业号的授权信息
 ```
 
-### [Weixin4jSettings说明](https://github.com/foxinmy/weixin4j/wiki/Weixin4jSettings)
+### weixin4j.properties
+`weixin4j.properties`是weixin4j中非必须的配置文件，默认获取{classpath根目录}/weixin4j.properties，包括微信账号等信息。
+
+[公众号配置](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-mp/src/main/resources/weixin4j.properties)
+
+[企业号配置](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-qy/src/main/resources/weixin4j.properties)
 
