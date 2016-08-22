@@ -42,7 +42,7 @@ weixinSuiteProxy.suite(suiteId).getAuthInfo(authCorpId); // 调用具体API(多�
 ```
 
 ### weixin4j.properties
-`weixin4j.properties`是weixin4j中非必须的配置文件，默认获取{classpath根目录}/weixin4j.properties，包括微信账号等信息。
+`weixin4j.properties`是weixin4j中非必须的配置文件，默认获取{classpath}/weixin4j.properties，包括微信账号等信息。
 
 [公众号配置](https://github.com/foxinmy/weixin4j/blob/master/weixin4j-mp/src/main/resources/weixin4j.properties)
 
