@@ -69,7 +69,7 @@ WeixinJSBridge.invoke('getBrandWCPayRequest',jspay,function(res){
 		if (!sign.equals(valid_sign)) {
 			return XmlStream.toXML(new XmlResult(Consts.FAIL, "签名错误"));
 		}
-		// TODO 处理业务逻辑
+		// TODO 处理业务逻辑，如没有特殊要求可以考虑单独启一个线程去处理自己的业务，对于微信签名过后就可以返回success了。
                 // 需要ajax的形式返回给微信，保证返回值能写到ResponseInputStream就行，Spring mvc使用 @ResponseBody注解，Servlet使用HttpServletResponse#getWrite#write
 		return XmlStream.toXML(new XmlResult(Consts.SUCCESS, ""));
 	}
