@@ -1,4 +1,4 @@
-# [JSAPI](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_1)是微信用户进入公众号的[H5页面调用](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_7&index=6)发起的支付。
+# [JSAPI](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_1)是微信用户进入公众号的[H5页面](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_7&index=6)使用JS发起的支付。
 
 ## 后台构造支付字符串
 ```java
