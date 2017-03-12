@@ -46,5 +46,12 @@ protected String getRootLocation() {
 					request.getServerName(), port);
 		}
 	}
+
+	protected String getFullLoction() {
+		String root = getRootLocation();
+		String queryString = request.getQueryString();
+		return String.format("%s%s%s", root, request.getRequestURI(),
+				StringUtil.isNotBlank(queryString) ? "?" + queryString : "");
+	}
 ```
 
