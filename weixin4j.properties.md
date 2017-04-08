@@ -47,6 +47,7 @@ weixin4j.account={"id":"wx4ab8f8de58159a57","secret":"1d4eb0f4bf556aaed539f30ed0
 "paySignKey":"微信支付中调用API的密钥 微信支付时需要填入"}
 
 # 公众号微信网页oauth授权重定向的url(在使用OauthApi时填写,也可自定义传入)
+
 # 详见：https://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421140842&token=&lang=zh_CN
 weixin4j.user.oauth.redirect.uri=
 
@@ -63,9 +64,10 @@ weixin4j.component.oauth.redirect.uri=
 weixin4j.component.user.oauth.redirect.uri=
 ```
 
-<hr/>
 # 企业号开发(weixin4j-qy)
+
 ## weixin4j.account
+
 JSON字符串类型，其值填写企业号的账号信息：
 
 + id：公众号的appid
